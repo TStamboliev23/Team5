@@ -1,0 +1,21 @@
+@{
+    ViewData["Title"] = "Нов жанр";
+}
+
+<h2>Нов жанр</h2>
+
+@if (TempData["Message"] is string message)
+{
+    <p class="msg">@message</p>
+}
+
+<form asp-action="Create" method="post">
+    <p>
+        <label for="name">Име на жанра:</label><br />
+        <input type="text" id="name" name="name" value="@ViewBag.Name" maxlength="50" required />
+    </p>
+    <p>
+        <button type="submit">Запази</button>
+        <a asp-action="Index">Отказ</a>
+    </p>
+</form>

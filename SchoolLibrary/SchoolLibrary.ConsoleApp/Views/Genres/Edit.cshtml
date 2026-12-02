@@ -1,0 +1,23 @@
+@model Genre
+@{
+    ViewData["Title"] = "Преименуване на жанр";
+}
+
+<h2>Преименуване на жанр</h2>
+
+@if (TempData["Message"] is string message)
+{
+    <p class="msg">@message</p>
+}
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" name="id" value="@Model.Id" />
+    <p>
+        <label for="name">Ново име на жанра:</label><br />
+        <input type="text" id="name" name="name" value="@Model.Name" maxlength="50" required />
+    </p>
+    <p>
+        <button type="submit">Преименувай</button>
+        <a asp-action="Index">Отказ</a>
+    </p>
+</form>
