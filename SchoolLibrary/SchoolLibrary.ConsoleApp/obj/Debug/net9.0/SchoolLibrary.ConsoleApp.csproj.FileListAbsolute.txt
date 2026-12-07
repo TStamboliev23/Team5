@@ -226,3 +226,16 @@ H:\Team5\SchoolLibrary\SchoolLibrary.ConsoleApp\bin\Debug\net9.0\runtimes\win\li
 H:\Team5\SchoolLibrary\SchoolLibrary.ConsoleApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
 H:\Team5\SchoolLibrary\SchoolLibrary.ConsoleApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
 H:\Team5\SchoolLibrary\SchoolLibrary.ConsoleApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.ConsoleApp\obj\Debug\net9.0\SchoolLibrary.ConsoleApp.csproj.AssemblyReference.cache
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.ConsoleApp\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.ConsoleApp\obj\Debug\net9.0\SchoolLibrary.ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.ConsoleApp\obj\Debug\net9.0\SchoolLibrary.ConsoleApp.AssemblyInfoInputs.cache
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.ConsoleApp\obj\Debug\net9.0\SchoolLibrary.ConsoleApp.AssemblyInfo.cs
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.ConsoleApp\obj\Debug\net9.0\SchoolLibrary.ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.ConsoleApp\obj\Debug\net9.0\SchoolLibrary.ConsoleApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.ConsoleApp\obj\Debug\net9.0\SchoolLibrary.ConsoleApp.RazorAssemblyInfo.cache
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.ConsoleApp\obj\Debug\net9.0\SchoolLibrary.ConsoleApp.RazorAssemblyInfo.cs
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.ConsoleApp\obj\Debug\net9.0\SchoolLibrary.ConsoleApp.sourcelink.json
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.ConsoleApp\obj\Debug\net9.0\SchoolLibrary.ConsoleApp.dll
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.ConsoleApp\obj\Debug\net9.0\refint\SchoolLibrary.ConsoleApp.dll
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.ConsoleApp\obj\Debug\net9.0\SchoolLibrary.ConsoleApp.pdb
