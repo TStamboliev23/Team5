@@ -16,7 +16,7 @@ public class BooksController : Controller
     // GET /Books
     public IActionResult Index()
     {
-        IReadOnlyList<Book> books = Array.Empty<Book>();
+        var books = _service.SearchBooks(null);
         return View(books);
     }
 }

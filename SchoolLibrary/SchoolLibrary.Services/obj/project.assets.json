@@ -3176,19 +3176,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\K4tZ3_\\.nuget\\packages\\": {}
+    "C:\\Users\\RISpasov23\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\K4tZ3_\\Desktop\\New folder\\Team5\\SchoolLibrary\\SchoolLibrary.Services\\SchoolLibrary.Services.csproj",
+      "projectUniqueName": "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Services\\SchoolLibrary.Services.csproj",
       "projectName": "SchoolLibrary.Services",
-      "projectPath": "C:\\Users\\K4tZ3_\\Desktop\\New folder\\Team5\\SchoolLibrary\\SchoolLibrary.Services\\SchoolLibrary.Services.csproj",
-      "packagesPath": "C:\\Users\\K4tZ3_\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\K4tZ3_\\Desktop\\New folder\\Team5\\SchoolLibrary\\SchoolLibrary.Services\\obj\\",
+      "projectPath": "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Services\\SchoolLibrary.Services.csproj",
+      "packagesPath": "C:\\Users\\RISpasov23\\.nuget\\packages\\",
+      "outputPath": "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Services\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\K4tZ3_\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\RISpasov23\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net9.0"
@@ -3198,11 +3198,10 @@
       },
       "frameworks": {
         "net9.0": {
-          "framework": "net9.0",
           "targetAlias": "net9.0",
           "projectReferences": {
-            "C:\\Users\\K4tZ3_\\Desktop\\New folder\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj": {
-              "projectPath": "C:\\Users\\K4tZ3_\\Desktop\\New folder\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj"
+            "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj": {
+              "projectPath": "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj"
             }
           }
         }
@@ -3217,11 +3216,10 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.300"
+      "SdkAnalysisLevel": "9.0.100"
     },
     "frameworks": {
       "net9.0": {
-        "framework": "net9.0",
         "targetAlias": "net9.0",
         "imports": [
           "net461",
@@ -3239,7 +3237,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.321/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
