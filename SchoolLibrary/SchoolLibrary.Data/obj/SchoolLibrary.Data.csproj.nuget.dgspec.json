@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj": {}
+    "C:\\Users\\K4tZ3_\\Desktop\\New folder\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj": {}
   },
   "projects": {
-    "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj": {
+    "C:\\Users\\K4tZ3_\\Desktop\\New folder\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj",
+        "projectUniqueName": "C:\\Users\\K4tZ3_\\Desktop\\New folder\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj",
         "projectName": "SchoolLibrary.Data",
-        "projectPath": "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj",
-        "packagesPath": "C:\\Users\\RISpasov23\\.nuget\\packages\\",
-        "outputPath": "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\obj\\",
+        "projectPath": "C:\\Users\\K4tZ3_\\Desktop\\New folder\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj",
+        "packagesPath": "C:\\Users\\K4tZ3_\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\K4tZ3_\\Desktop\\New folder\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\RISpasov23\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\K4tZ3_\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -38,7 +38,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.100"
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net9.0": {
@@ -73,7 +73,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.321/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

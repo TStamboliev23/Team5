@@ -6,34 +6,82 @@
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeSettings">
+    <configurations />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="ccc016e3-0d8f-4977-912b-e4361a2049c1" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/Controllers/GenresController.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/Views/Genres/Create.cshtml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/Views/Genres/Edit.cshtml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/Views/Genres/Index.cshtml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/SchoolLibrary.Data/LibraryDbContext.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/SchoolLibrary.Data/Models/Genre.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/SchoolLibrary.Data/Repositories/EfGenreRepository.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/SchoolLibrary.Data/Repositories/IGenreRepository.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/SchoolLibrary.Services/GenreService.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/SchoolLibrary.Services/OperationResult.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.SchoolLibrary/.idea/indexLayout.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.SchoolLibrary/.idea/indexLayout.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.SchoolLibrary/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.SchoolLibrary/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/Controllers/BooksController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/Controllers/BooksController.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/Program.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/SchoolLibrary.ConsoleApp.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/SchoolLibrary.ConsoleApp.csproj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/Views/Shared/_Layout.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/Views/Shared/_Layout.cshtml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/Views/Books/Index.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/Views/Books/Index.cshtml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/bin/Debug/net9.0/SchoolLibrary.ConsoleApp.deps.json" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/bin/Debug/net9.0/SchoolLibrary.ConsoleApp.deps.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/bin/Debug/net9.0/SchoolLibrary.ConsoleApp.dll" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/bin/Debug/net9.0/SchoolLibrary.ConsoleApp.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/bin/Debug/net9.0/SchoolLibrary.ConsoleApp.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/bin/Debug/net9.0/SchoolLibrary.ConsoleApp.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/bin/Debug/net9.0/SchoolLibrary.ConsoleApp.staticwebassets.endpoints.json" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/bin/Debug/net9.0/SchoolLibrary.ConsoleApp.staticwebassets.endpoints.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/bin/Debug/net9.0/SchoolLibrary.Data.dll" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/bin/Debug/net9.0/SchoolLibrary.Data.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/bin/Debug/net9.0/SchoolLibrary.Data.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/bin/Debug/net9.0/SchoolLibrary.Data.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/bin/Debug/net9.0/SchoolLibrary.Services.dll" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/bin/Debug/net9.0/SchoolLibrary.Services.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/bin/Debug/net9.0/SchoolLibrary.Services.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/bin/Debug/net9.0/SchoolLibrary.Services.pdb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/SchoolLibrary.ConsoleApp.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/SchoolLibrary.ConsoleApp.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/SchoolLibrary.ConsoleApp.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/SchoolLibrary.ConsoleApp.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Data/SchoolLibrary.Data.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Data/SchoolLibrary.Data.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/SchoolLibrary.ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/SchoolLibrary.ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/SchoolLibrary.ConsoleApp.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/SchoolLibrary.ConsoleApp.assets.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/SchoolLibrary.ConsoleApp.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/SchoolLibrary.ConsoleApp.csproj.AssemblyReference.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/SchoolLibrary.ConsoleApp.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/SchoolLibrary.ConsoleApp.csproj.CoreCompileInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/SchoolLibrary.ConsoleApp.csproj.FileListAbsolute.txt" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/SchoolLibrary.ConsoleApp.csproj.FileListAbsolute.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/SchoolLibrary.ConsoleApp.dll" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/SchoolLibrary.ConsoleApp.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/SchoolLibrary.ConsoleApp.genruntimeconfig.cache" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/SchoolLibrary.ConsoleApp.genruntimeconfig.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/SchoolLibrary.ConsoleApp.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/SchoolLibrary.ConsoleApp.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/SchoolLibrary.ConsoleApp.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/SchoolLibrary.ConsoleApp.sourcelink.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/ref/SchoolLibrary.ConsoleApp.dll" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/ref/SchoolLibrary.ConsoleApp.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/refint/SchoolLibrary.ConsoleApp.dll" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/refint/SchoolLibrary.ConsoleApp.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/staticwebassets.build.endpoints.json" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/Debug/net9.0/staticwebassets.build.endpoints.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/SchoolLibrary.ConsoleApp.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/SchoolLibrary.ConsoleApp.csproj.nuget.dgspec.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/SchoolLibrary.ConsoleApp.csproj.nuget.g.props" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/SchoolLibrary.ConsoleApp.csproj.nuget.g.props" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/SchoolLibrary.ConsoleApp.csproj.nuget.g.targets" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/SchoolLibrary.ConsoleApp.csproj.nuget.g.targets" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/project.assets.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/project.nuget.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/project.packagespec.json" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/project.packagespec.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/rider.project.model.nuget.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.ConsoleApp/obj/rider.project.restore.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Data/bin/Debug/net9.0/SchoolLibrary.Data.dll" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Data/bin/Debug/net9.0/SchoolLibrary.Data.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Data/bin/Debug/net9.0/SchoolLibrary.Data.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Data/bin/Debug/net9.0/SchoolLibrary.Data.pdb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/SchoolLibrary.Data/obj/Debug/net9.0/SchoolLibrary.Data.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Data/obj/Debug/net9.0/SchoolLibrary.Data.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/SchoolLibrary.Data/obj/Debug/net9.0/SchoolLibrary.Data.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Data/obj/Debug/net9.0/SchoolLibrary.Data.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Services/BookService.cs" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Services/BookService.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Data/obj/Debug/net9.0/SchoolLibrary.Data.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Data/obj/Debug/net9.0/SchoolLibrary.Data.csproj.CoreCompileInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Data/obj/Debug/net9.0/SchoolLibrary.Data.dll" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Data/obj/Debug/net9.0/SchoolLibrary.Data.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Data/obj/Debug/net9.0/SchoolLibrary.Data.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Data/obj/Debug/net9.0/SchoolLibrary.Data.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Data/obj/Debug/net9.0/SchoolLibrary.Data.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Data/obj/Debug/net9.0/SchoolLibrary.Data.sourcelink.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Data/obj/Debug/net9.0/ref/SchoolLibrary.Data.dll" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Data/obj/Debug/net9.0/ref/SchoolLibrary.Data.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Data/obj/Debug/net9.0/refint/SchoolLibrary.Data.dll" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Data/obj/Debug/net9.0/refint/SchoolLibrary.Data.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Data/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Data/obj/rider.project.model.nuget.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Data/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Data/obj/rider.project.restore.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Services/bin/Debug/net9.0/SchoolLibrary.Data.dll" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Services/bin/Debug/net9.0/SchoolLibrary.Data.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Services/bin/Debug/net9.0/SchoolLibrary.Data.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Services/bin/Debug/net9.0/SchoolLibrary.Data.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Services/bin/Debug/net9.0/SchoolLibrary.Services.dll" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Services/bin/Debug/net9.0/SchoolLibrary.Services.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Services/bin/Debug/net9.0/SchoolLibrary.Services.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Services/bin/Debug/net9.0/SchoolLibrary.Services.pdb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/SchoolLibrary.Services/obj/Debug/net9.0/SchoolLibrary.Services.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Services/obj/Debug/net9.0/SchoolLibrary.Services.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/SchoolLibrary.Services/obj/Debug/net9.0/SchoolLibrary.Services.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Services/obj/Debug/net9.0/SchoolLibrary.Services.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Services/obj/Debug/net9.0/SchoolLibrary.Services.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Services/obj/Debug/net9.0/SchoolLibrary.Services.csproj.AssemblyReference.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Services/obj/Debug/net9.0/SchoolLibrary.Services.dll" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Services/obj/Debug/net9.0/SchoolLibrary.Services.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Services/obj/Debug/net9.0/SchoolLibrary.Services.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Services/obj/Debug/net9.0/SchoolLibrary.Services.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Services/obj/Debug/net9.0/SchoolLibrary.Services.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Services/obj/Debug/net9.0/SchoolLibrary.Services.sourcelink.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Services/obj/Debug/net9.0/ref/SchoolLibrary.Services.dll" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Services/obj/Debug/net9.0/ref/SchoolLibrary.Services.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Services/obj/Debug/net9.0/refint/SchoolLibrary.Services.dll" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Services/obj/Debug/net9.0/refint/SchoolLibrary.Services.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Services/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Services/obj/rider.project.model.nuget.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Services/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Services/obj/rider.project.restore.info" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/SchoolLibrary.Tests/obj/Debug/net9.0/SchoolLibrary.Tests.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Tests/obj/Debug/net9.0/SchoolLibrary.Tests.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/SchoolLibrary.Tests/obj/Debug/net9.0/SchoolLibrary.Tests.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Tests/obj/Debug/net9.0/SchoolLibrary.Tests.AssemblyInfoInputs.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/SchoolLibrary.Tests/obj/Debug/net9.0/SchoolLibrary.Tests.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Tests/obj/Debug/net9.0/SchoolLibrary.Tests.csproj.AssemblyReference.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Tests/obj/SchoolLibrary.Tests.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Tests/obj/SchoolLibrary.Tests.csproj.nuget.dgspec.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Tests/obj/SchoolLibrary.Tests.csproj.nuget.g.props" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Tests/obj/SchoolLibrary.Tests.csproj.nuget.g.props" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Tests/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Tests/obj/project.nuget.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SchoolLibrary.Tests/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/SchoolLibrary.Tests/obj/rider.project.restore.info" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -47,10 +95,77 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
   <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/SchoolLibrary.ConsoleApp/bin/Debug/net9.0/SchoolLibrary.ConsoleApp.deps.json" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/SchoolLibrary.ConsoleApp/bin/Debug/net9.0/SchoolLibrary.ConsoleApp.runtimeconfig.json" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/SchoolLibrary.Data/Models/Book.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/SchoolLibrary.Data/Repositories/IBookRepository.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/SchoolLibrary.Data/Repositories/InMemoryBookRepository.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/SchoolLibrary.Services/BookService.cs" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.4914761237955805" />
+      <entry key="MS500" value="3.328819889043304" />
+      <entry key="S2" value="6.964184178066753" />
+      <entry key="S5" value="8.592211698137522" />
+      <entry key="S10" value="9.2592215254091" />
+      <entry key="S30" value="9.861527178706234" />
+      <entry key="S60" value="10.355544447832095" />
+      <entry key="M2" value="10.92639104770763" />
+      <entry key="M5" value="11.615777340960188" />
+      <entry key="M10" value="12.090786228826122" />
+      <entry key="M15" value="12.324625924277651" />
+      <entry key="M30" value="12.620052753278088" />
+      <entry key="H1" value="12.79771244752393" />
+      <entry key="H2" value="12.895526175109527" />
+      <entry key="H4" value="12.946896803887963" />
+      <entry key="D1" value="12.991026168446881" />
+      <entry key="W1" value="12.998714964817523" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="8.037923417040724E-72" />
+      <entry key="S2" value="1.6837824013015285E-18" />
+      <entry key="S5" value="7.771670627418717E-8" />
+      <entry key="S10" value="2.787771623971146E-4" />
+      <entry key="S30" value="0.06532594953552522" />
+      <entry key="S60" value="0.2555894159301696" />
+      <entry key="M2" value="0.5055585187989315" />
+      <entry key="M5" value="0.7612171655185453" />
+      <entry key="M10" value="0.8724776017288614" />
+      <entry key="M15" value="0.9130674433508633" />
+      <entry key="M30" value="0.9555456259911734" />
+      <entry key="H1" value="0.9775201409644579" />
+      <entry key="H2" value="0.9886961823353309" />
+      <entry key="H4" value="0.9943320282155911" />
+      <entry key="D1" value="0.9990530993116754" />
+      <entry key="W1" value="0.9998646735457387" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.398072334541445" />
+      <entry key="MS500" value="3.2562194648422476" />
+      <entry key="S2" value="6.878195154601658" />
+      <entry key="S5" value="8.541739975571215" />
+      <entry key="S10" value="9.23065329904486" />
+      <entry key="S30" value="9.910047809415088" />
+      <entry key="S60" value="10.59307951350875" />
+      <entry key="M2" value="11.416408398642695" />
+      <entry key="M5" value="12.367254803701874" />
+      <entry key="M10" value="12.957016361844387" />
+      <entry key="M15" value="13.233053528287405" />
+      <entry key="M30" value="13.572971478068416" />
+      <entry key="H1" value="13.77382541059336" />
+      <entry key="H2" value="13.883492782915754" />
+      <entry key="H4" value="13.940857197859849" />
+      <entry key="D1" value="13.990016346412276" />
+      <entry key="W1" value="13.99857062512335" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="SWEA" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;customColor&quot;: &quot;&quot;,
@@ -65,14 +180,22 @@
   &quot;keyToString&quot;: {
     &quot;.NET Project.SchoolLibrary.ConsoleApp.executor&quot;: &quot;Run&quot;,
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;Data-Base&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;rider.unittesting.toolwindow.stripe.button.shown&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;consents&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
@@ -82,10 +205,8 @@
       <option name="PROGRAM_PARAMETERS" value="" />
       <option name="WORKING_DIRECTORY" value="" />
       <option name="PASS_PARENT_ENVS" value="1" />
-      <option name="USE_EXTERNAL_CONSOLE" value="0" />
       <option name="ENV_FILE_PATHS" value="" />
       <option name="REDIRECT_INPUT_PATH" value="" />
-      <option name="PTY_MODE" value="Auto" />
       <option name="MIXED_MODE_DEBUG" value="0" />
       <option name="USE_MONO" value="0" />
       <option name="RUNTIME_ARGUMENTS" value="" />
@@ -150,5 +271,9 @@
         </breakpoint>
       </breakpoints>
     </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
   </component>
 </project>

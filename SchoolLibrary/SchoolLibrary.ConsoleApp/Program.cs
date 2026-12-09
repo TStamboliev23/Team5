@@ -1,36 +1,46 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using ClassLibrary.Services;
+using Microsoft.EntityFrameworkCore;
 using SchoolLibrary.Data;
 using SchoolLibrary.Data.Repositories;
 using SchoolLibrary.Services;
-using ClassLibrary.Services;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // 1. Включваме контролерите и изгледите (MVC)
 builder.Services.AddControllersWithViews();
 
-// 2. Регистрираме DbContext (това липсваше!)
-builder.Services.AddDbContext<LibraryDbContext>(options =>
-    options.UseSqlite("Data Source=library.db"));
+// 2. Регистрираме DbContext към SQL Server чрез connection string от appsettings.json
+var connectionString = builder.Configuration.GetConnectionString("Library")
+                       ?? throw new InvalidOperationException("Connection string 'Library' not found.");
 
-// 3. Регистрираме нашите класове
-builder.Services.AddSingleton<IBookRepository, InMemoryBookRepository>();
-builder.Services.AddSingleton(sp => new BookService(sp.GetRequiredService<IBookRepository>()));
+builder.Services.AddDbContext<LibraryDbContext>(options =>
+    options.UseSqlServer(connectionString));
+
+// 3. Регистрираме репозиторитата и услугите
+builder.Services.AddScoped<IBookRepository, EfBookRepository>();
+builder.Services.AddScoped<BookService>();
 builder.Services.AddScoped<IGenreRepository, EfGenreRepository>();
 builder.Services.AddScoped<GenreService>();
 
 var app = builder.Build();
 
-// 4. Създаваме базата данни и таблиците автоматично при старт
-using (var scope = app.Services.CreateScope())
+if (!app.Environment.IsDevelopment())
 {
-    var db = scope.ServiceProvider.GetRequiredService<LibraryDbContext>();
-    db.Database.EnsureCreated();
+    app.UseExceptionHandler("/Home/Error");
+    app.UseHsts();
 }
 
-// 5. Казваме кои адреси към кой контролер водят
+app.UseHttpsRedirection();
+app.UseStaticFiles();
+
+app.UseRouting();
+
+app.UseAuthorization();
+
+// 4. Казваме кои адреси към кой контролер водят
 app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Books}/{action=Index}/{id?}");
 
-// 6. Стартираме сървъра
+// 5. Стартираме сървъра
 app.Run();

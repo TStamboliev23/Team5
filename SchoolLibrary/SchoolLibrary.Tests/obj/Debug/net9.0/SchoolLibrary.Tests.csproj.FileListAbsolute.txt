@@ -102,3 +102,14 @@ C:\Users\RISpasov23\Solution\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\
 C:\Users\RISpasov23\Solution\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\SchoolLibrary.Tests.pdb
 C:\Users\RISpasov23\Solution\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\SchoolLibrary.Tests.genruntimeconfig.cache
 C:\Users\RISpasov23\Solution\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\ref\SchoolLibrary.Tests.dll
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.Tests\bin\Debug\net9.0\.msCoverageSourceRootsMapping_SchoolLibrary.Tests
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.Tests\bin\Debug\net9.0\CoverletSourceRootsMapping_SchoolLibrary.Tests
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\SchoolLibrary.Tests.csproj.AssemblyReference.cache
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\SchoolLibrary.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\SchoolLibrary.Tests.AssemblyInfoInputs.cache
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\SchoolLibrary.Tests.AssemblyInfo.cs
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\SchoolLibrary.Tests.csproj.CoreCompileInputs.cache
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\SchoolLibrary.Tests.sourcelink.json
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\SchoolLibrary.Tests.dll
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\refint\SchoolLibrary.Tests.dll
+C:\Users\K4tZ3_\Desktop\New folder\Team5\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\SchoolLibrary.Tests.pdb
