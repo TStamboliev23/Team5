@@ -1,8 +1,10 @@
 using Microsoft.AspNetCore.Mvc;
 using ClassLibrary.Services;
 using SchoolLibrary.Data.Models;
-using SchoolLibrary.Data.Repositories;
-public class GenresController : Controller
+
+namespace SchoolLibrary.ConsoleApp.Controllers;
+
+public class GenresController : AppController
 {
     private readonly GenreService _genreService;
 
@@ -31,12 +33,12 @@ public class GenresController : Controller
 
         if (!result.Success)
         {
-            TempData["Error"] = result.Message;
+            Notify(result);
             ViewBag.Name = name;
             return View();
         }
 
-        TempData["Success"] = result.Message;
+        Notify(result);
         return RedirectToAction(nameof(Index));
     }
 
@@ -44,9 +46,9 @@ public class GenresController : Controller
     public IActionResult Edit(int id)
     {
         var genre = _genreService.GetById(id);
+
         if (genre == null)
         {
-            TempData["Error"] = "Жанрът не е намерен.";
             return RedirectToAction(nameof(Index));
         }
 
@@ -61,11 +63,11 @@ public class GenresController : Controller
 
         if (!result.Success)
         {
-            TempData["Error"] = result.Message;
+            Notify(result);
             return View(new Genre { Id = id, Name = name });
         }
 
-        TempData["Success"] = result.Message;
+        Notify(result);
         return RedirectToAction(nameof(Index));
     }
 
@@ -75,10 +77,7 @@ public class GenresController : Controller
     {
         var result = _genreService.Delete(id);
 
-        if (result.Success)
-            TempData["Success"] = result.Message;
-        else
-            TempData["Error"] = result.Message;
+        Notify(result);
 
         return RedirectToAction(nameof(Index));
     }

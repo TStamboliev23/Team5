@@ -1,0 +1,19 @@
+@model SchoolLibrary.ConsoleApp.Models.BookFormModel
+
+@{
+    ViewData["Title"] = "Добавяне на книга";
+}
+
+<h1>Добавяне на книга</h1>
+
+<form asp-action="Create" method="post">
+    <partial name="_BookForm" />
+
+    <button type="submit" class="btn btn-primary">
+        Добави книга
+    </button>
+
+    <a asp-action="Index" class="btn btn-secondary">
+        Отказ
+    </a>
+</form>
