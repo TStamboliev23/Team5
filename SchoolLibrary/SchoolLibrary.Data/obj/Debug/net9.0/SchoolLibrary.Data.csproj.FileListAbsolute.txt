@@ -94,16 +94,3 @@ C:\Project\Team5\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary
 C:\Project\Team5\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\refint\SchoolLibrary.Data.dll
 C:\Project\Team5\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.pdb
 C:\Project\Team5\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\ref\SchoolLibrary.Data.dll
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Data\bin\Debug\net9.0\SchoolLibrary.Data.deps.json
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Data\bin\Debug\net9.0\SchoolLibrary.Data.dll
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Data\bin\Debug\net9.0\SchoolLibrary.Data.pdb
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.csproj.AssemblyReference.cache
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.AssemblyInfoInputs.cache
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.AssemblyInfo.cs
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.csproj.CoreCompileInputs.cache
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.sourcelink.json
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.dll
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\refint\SchoolLibrary.Data.dll
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\SchoolLibrary.Data.pdb
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Data\obj\Debug\net9.0\ref\SchoolLibrary.Data.dll

@@ -124,14 +124,3 @@ C:\Project\Team5\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\SchoolLibrar
 C:\Project\Team5\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\SchoolLibrary.Tests.dll
 C:\Project\Team5\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\refint\SchoolLibrary.Tests.dll
 C:\Project\Team5\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\SchoolLibrary.Tests.pdb
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Tests\bin\Debug\net9.0\.msCoverageSourceRootsMapping_SchoolLibrary.Tests
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Tests\bin\Debug\net9.0\CoverletSourceRootsMapping_SchoolLibrary.Tests
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\SchoolLibrary.Tests.csproj.AssemblyReference.cache
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\SchoolLibrary.Tests.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\SchoolLibrary.Tests.AssemblyInfoInputs.cache
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\SchoolLibrary.Tests.AssemblyInfo.cs
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\SchoolLibrary.Tests.csproj.CoreCompileInputs.cache
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\SchoolLibrary.Tests.sourcelink.json
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\SchoolLibrary.Tests.dll
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\refint\SchoolLibrary.Tests.dll
-C:\Users\PCX\Team5\SchoolLibrary\SchoolLibrary.Tests\obj\Debug\net9.0\SchoolLibrary.Tests.pdb

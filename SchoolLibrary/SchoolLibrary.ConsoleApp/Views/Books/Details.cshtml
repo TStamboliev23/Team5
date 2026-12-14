@@ -4,32 +4,28 @@
     ViewData["Title"] = "Детайли за книга";
 }
 
-<div class="page-header" style="max-width: 650px; margin: 0 auto 1.25rem auto;">
-    <h2>Детайли за книга</h2>
-    <a href="/Books" class="btn btn-details">&larr; Назад към списъка</a>
+<h1>Детайли за книга</h1>
+
+<div class="mb-3">
+    <p><strong>Заглавие:</strong> @Model.Title</p>
+    <p><strong>Автор:</strong> @Model.Author</p>
+    <p><strong>Година:</strong> @Model.Year</p>
+    <p><strong>Общо копия:</strong> @Model.TotalCopies</p>
+    <p><strong>Жанр:</strong> @Model.Genre?.Name</p>
 </div>
 
-<div class="card" style="max-width: 650px; margin: 0 auto; padding: 24px;">
-    <div style="border-bottom: 2px solid #e9edc9; padding-bottom: 14px; margin-bottom: 18px;">
-        <h3 style="color: #1b4332; font-size: 1.4rem; margin-bottom: 4px;">@Model.Title</h3>
-        <span style="color: #6b7280; font-size: 0.95rem;">от <strong>@Model.Author</strong></span>
-    </div>
+<a asp-action="Edit"
+   asp-route-id="@Model.Id"
+   class="btn btn-primary">
+    Редактирай
+</a>
 
-    <div style="display: grid; grid-template-columns: 150px 1fr; row-gap: 14px; align-items: center; margin-bottom: 24px;">
-        <span style="color: #6b7280; font-weight: 600;">Година:</span>
-        <span style="font-weight: 500;">@Model.Year</span>
+<a asp-action="Delete"
+   asp-route-id="@Model.Id"
+   class="btn btn-danger">
+    Изтрий
+</a>
 
-        <span style="color: #6b7280; font-weight: 600;">Жанр:</span>
-        <div>
-            <span class="badge badge-genre">@(Model.Genre?.Name ?? "Без жанр")</span>
-        </div>
-
-        <span style="color: #6b7280; font-weight: 600;">Общо копия:</span>
-        <span style="font-weight: 600;">@Model.TotalCopies бр.</span>
-    </div>
-
-    <div style="border-top: 1px solid #e5e7eb; padding-top: 16px; display: flex; gap: 10px;">
-        <a href="/Books/Edit/@Model.Id" class="btn btn-edit">Редактирай</a>
-        <a href="/Books/Delete/@Model.Id" class="btn btn-delete">Изтрий</a>
-    </div>
-</div>
+<a asp-action="Index" class="btn btn-secondary">
+    Назад към списъка
+</a>
