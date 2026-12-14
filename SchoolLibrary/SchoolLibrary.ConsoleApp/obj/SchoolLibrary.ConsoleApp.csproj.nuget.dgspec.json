@@ -1,20 +1,24 @@
 {
   "format": 1,
   "restore": {
-    "H:\\Team5\\SchoolLibrary\\SchoolLibrary.ConsoleApp\\SchoolLibrary.ConsoleApp.csproj": {}
+    "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.ConsoleApp\\SchoolLibrary.ConsoleApp.csproj": {}
   },
   "projects": {
-    "H:\\Team5\\SchoolLibrary\\SchoolLibrary.ConsoleApp\\SchoolLibrary.ConsoleApp.csproj": {
+    "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.ConsoleApp\\SchoolLibrary.ConsoleApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "H:\\Team5\\SchoolLibrary\\SchoolLibrary.ConsoleApp\\SchoolLibrary.ConsoleApp.csproj",
+        "projectUniqueName": "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.ConsoleApp\\SchoolLibrary.ConsoleApp.csproj",
         "projectName": "SchoolLibrary.ConsoleApp",
-        "projectPath": "H:\\Team5\\SchoolLibrary\\SchoolLibrary.ConsoleApp\\SchoolLibrary.ConsoleApp.csproj",
-        "packagesPath": "C:\\Users\\RISpasov23\\.nuget\\packages\\",
-        "outputPath": "H:\\Team5\\SchoolLibrary\\SchoolLibrary.ConsoleApp\\obj\\",
+        "projectPath": "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.ConsoleApp\\SchoolLibrary.ConsoleApp.csproj",
+        "packagesPath": "C:\\Users\\PCX\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.ConsoleApp\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\RISpasov23\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\PCX\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -24,10 +28,11 @@
         },
         "frameworks": {
           "net9.0": {
+            "framework": "net9.0",
             "targetAlias": "net9.0",
             "projectReferences": {
-              "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Services\\SchoolLibrary.Services.csproj": {
-                "projectPath": "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Services\\SchoolLibrary.Services.csproj"
+              "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.Services\\SchoolLibrary.Services.csproj": {
+                "projectPath": "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.Services\\SchoolLibrary.Services.csproj"
               }
             }
           }
@@ -42,10 +47,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.100"
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net9.0": {
+          "framework": "net9.0",
           "targetAlias": "net9.0",
           "dependencies": {
             "Microsoft.EntityFrameworkCore.Design": {
@@ -78,21 +84,25 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Users\\PCX\\.dotnet\\sdk\\9.0.321/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj": {
+    "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj",
+        "projectUniqueName": "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj",
         "projectName": "SchoolLibrary.Data",
-        "projectPath": "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj",
-        "packagesPath": "C:\\Users\\RISpasov23\\.nuget\\packages\\",
-        "outputPath": "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\obj\\",
+        "projectPath": "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj",
+        "packagesPath": "C:\\Users\\PCX\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\RISpasov23\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\PCX\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -102,6 +112,7 @@
         },
         "frameworks": {
           "net9.0": {
+            "framework": "net9.0",
             "targetAlias": "net9.0",
             "projectReferences": {}
           }
@@ -116,10 +127,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.100"
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net9.0": {
+          "framework": "net9.0",
           "targetAlias": "net9.0",
           "dependencies": {
             "Microsoft.EntityFrameworkCore.InMemory": {
@@ -151,21 +163,25 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Users\\PCX\\.dotnet\\sdk\\9.0.321/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Services\\SchoolLibrary.Services.csproj": {
+    "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.Services\\SchoolLibrary.Services.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Services\\SchoolLibrary.Services.csproj",
+        "projectUniqueName": "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.Services\\SchoolLibrary.Services.csproj",
         "projectName": "SchoolLibrary.Services",
-        "projectPath": "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Services\\SchoolLibrary.Services.csproj",
-        "packagesPath": "C:\\Users\\RISpasov23\\.nuget\\packages\\",
-        "outputPath": "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Services\\obj\\",
+        "projectPath": "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.Services\\SchoolLibrary.Services.csproj",
+        "packagesPath": "C:\\Users\\PCX\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.Services\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\RISpasov23\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\PCX\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -175,10 +191,11 @@
         },
         "frameworks": {
           "net9.0": {
+            "framework": "net9.0",
             "targetAlias": "net9.0",
             "projectReferences": {
-              "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj": {
-                "projectPath": "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj"
+              "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj": {
+                "projectPath": "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj"
               }
             }
           }
@@ -193,10 +210,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.100"
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net9.0": {
+          "framework": "net9.0",
           "targetAlias": "net9.0",
           "imports": [
             "net461",
@@ -214,7 +232,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Users\\PCX\\.dotnet\\sdk\\9.0.321/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

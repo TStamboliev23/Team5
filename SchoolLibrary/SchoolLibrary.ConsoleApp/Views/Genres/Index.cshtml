@@ -1,40 +1,49 @@
-@model IReadOnlyList<Genre>
-@{
-    ViewData["Title"] = "Жанрове";
-}
+@* ЗАПАЗИ ТВОЯ @model РЕД ТУК НАЙ-ОТГОРЕ *@
 
-@if (TempData["Message"] is string message)
-{
-    <p class="msg">@message</p>
-}
+<div class="page-header">
+    <h2>Книги</h2>
+    <a asp-action="Create" class="btn btn-add">+ Добави книга</a>
+</div>
 
-<p>
-    <a asp-action="Create">+ Добави жанр</a>
-</p>
-
-<table>
-    <thead>
-    <tr>
-        <th>Жанр</th>
-        <th>Книги</th>
-        <th></th>
-    </tr>
-    </thead>
-    <tbody>
-    @foreach (var genre in Model)
-    {
+<div class="card">
+    <table>
+        <thead>
         <tr>
-            <td>@genre.Name</td>
-            <td>@(genre.Books?.Count ?? 0)</td>
-            <td>
-                <a asp-action="Edit" asp-route-id="@genre.Id">Преименувай</a>
-                    
-                <form asp-action="Delete" asp-route-id="@genre.Id" method="post" style="display:inline;"
-                      onsubmit="return confirm('Сигурни ли сте, че искате да изтриете жанра „@genre.Name“?');">
-                    <button type="submit">Изтрий</button>
-                </form>
-            </td>
+            <th>№</th>
+            <th>Заглавие</th>
+            <th>Автор</th>
+            <th>Жанр</th>
+            <th class="text-center">Общо копия</th>
+            <th class="text-center">Налични копия</th>
+            <th class="text-right">Действия</th>
         </tr>
-    }
-    </tbody>
-</table>
+        </thead>
+        <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td class="fw-bold">@item.Title</td>
+                <td>@item.Author</td>
+                <td><span class="badge badge-genre">@item.GenreName</span></td>
+                <td class="text-center">@item.TotalCopies</td>
+                <td class="text-center">
+                    @if (item.AvailableCopies > 0)
+                    {
+                        <span class="badge badge-ok">@item.AvailableCopies</span>
+                    }
+                    else
+                    {
+                        <span class="badge badge-empty">0</span>
+                    }
+                </td>
+                <td class="text-right">
+                    <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-details">Детайли</a>
+                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-edit">Редактирай</a>
+                    <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-delete">Изтрий</a>
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>
+</div>

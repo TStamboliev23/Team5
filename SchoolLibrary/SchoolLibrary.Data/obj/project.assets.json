@@ -3158,19 +3158,24 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\RISpasov23\\.nuget\\packages\\": {}
+    "C:\\Users\\PCX\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj",
+      "projectUniqueName": "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj",
       "projectName": "SchoolLibrary.Data",
-      "projectPath": "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj",
-      "packagesPath": "C:\\Users\\RISpasov23\\.nuget\\packages\\",
-      "outputPath": "H:\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\obj\\",
+      "projectPath": "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj",
+      "packagesPath": "C:\\Users\\PCX\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
       "configFilePaths": [
-        "C:\\Users\\RISpasov23\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\PCX\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config"
       ],
       "originalTargetFrameworks": [
         "net9.0"
@@ -3180,6 +3185,7 @@
       },
       "frameworks": {
         "net9.0": {
+          "framework": "net9.0",
           "targetAlias": "net9.0",
           "projectReferences": {}
         }
@@ -3194,10 +3200,11 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.100"
+      "SdkAnalysisLevel": "9.0.300"
     },
     "frameworks": {
       "net9.0": {
+        "framework": "net9.0",
         "targetAlias": "net9.0",
         "dependencies": {
           "Microsoft.EntityFrameworkCore.InMemory": {
@@ -3229,7 +3236,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Users\\PCX\\.dotnet\\sdk\\9.0.321/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
