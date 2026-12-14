@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using Microsoft.EntityFrameworkCore;
 using SchoolLibrary.Data.Models;
+using System;
 
 namespace SchoolLibrary.Data.Repositories
 {
@@ -44,6 +45,29 @@ namespace SchoolLibrary.Data.Repositories
             return _context.Books
                 .Include(b => b.Genre)
                 .FirstOrDefault(b => b.Id == id);
+        }
+
+        public void Add(Book book)
+        {
+            _context.Books.Add(book);
+            _context.SaveChanges();
+        }
+
+        public void Update(Book book)
+        {
+            _context.SaveChanges();
+        }
+
+        public void Delete(Book book)
+        {
+            _context.Books.Remove(book);
+            _context.SaveChanges();
+        }
+
+        public int CountActiveLoans(int bookId)
+        {
+            return _context.Loans
+                .Count(l => l.BookId == bookId && l.ReturnDate == null);
         }
     }
 }

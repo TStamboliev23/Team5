@@ -1,0 +1,28 @@
+@model SchoolLibrary.Data.Models.Book
+
+@{
+    ViewData["Title"] = "Изтриване на книга";
+}
+
+<h1>Изтриване на книга</h1>
+
+<h4>Сигурни ли сте, че искате да изтриете тази книга?</h4>
+
+<div class="mb-3">
+    <p><strong>Заглавие:</strong> @Model.Title</p>
+    <p><strong>Автор:</strong> @Model.Author</p>
+    <p><strong>Година:</strong> @Model.Year</p>
+</div>
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" name="id" value="@Model.Id" />
+
+    <button type="submit" class="btn btn-danger">
+        Изтрий
+    </button>
+
+    <a asp-action="Details" asp-route-id="@Model.Id"
+       class="btn btn-secondary">
+        Отказ
+    </a>
+</form>
