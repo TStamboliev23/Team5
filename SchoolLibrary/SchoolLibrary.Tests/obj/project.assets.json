@@ -4127,24 +4127,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\PCX\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\K4tZ3_\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.Tests\\SchoolLibrary.Tests.csproj",
+      "projectUniqueName": "C:\\Users\\K4tZ3_\\Desktop\\Project\\Team5\\SchoolLibrary\\SchoolLibrary.Tests\\SchoolLibrary.Tests.csproj",
       "projectName": "SchoolLibrary.Tests",
-      "projectPath": "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.Tests\\SchoolLibrary.Tests.csproj",
-      "packagesPath": "C:\\Users\\PCX\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.Tests\\obj\\",
+      "projectPath": "C:\\Users\\K4tZ3_\\Desktop\\Project\\Team5\\SchoolLibrary\\SchoolLibrary.Tests\\SchoolLibrary.Tests.csproj",
+      "packagesPath": "C:\\Users\\K4tZ3_\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\K4tZ3_\\Desktop\\Project\\Team5\\SchoolLibrary\\SchoolLibrary.Tests\\obj\\",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\PCX\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config"
+        "C:\\Users\\K4tZ3_\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net9.0"
@@ -4157,11 +4152,11 @@
           "framework": "net9.0",
           "targetAlias": "net9.0",
           "projectReferences": {
-            "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj": {
-              "projectPath": "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj"
+            "C:\\Users\\K4tZ3_\\Desktop\\Project\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj": {
+              "projectPath": "C:\\Users\\K4tZ3_\\Desktop\\Project\\Team5\\SchoolLibrary\\SchoolLibrary.Data\\SchoolLibrary.Data.csproj"
             },
-            "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.Services\\SchoolLibrary.Services.csproj": {
-              "projectPath": "C:\\Users\\PCX\\Team5\\SchoolLibrary\\SchoolLibrary.Services\\SchoolLibrary.Services.csproj"
+            "C:\\Users\\K4tZ3_\\Desktop\\Project\\Team5\\SchoolLibrary\\SchoolLibrary.Services\\SchoolLibrary.Services.csproj": {
+              "projectPath": "C:\\Users\\K4tZ3_\\Desktop\\Project\\Team5\\SchoolLibrary\\SchoolLibrary.Services\\SchoolLibrary.Services.csproj"
             }
           }
         }
@@ -4216,7 +4211,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Users\\PCX\\.dotnet\\sdk\\9.0.321/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.321/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
