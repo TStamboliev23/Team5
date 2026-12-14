@@ -2,76 +2,187 @@
 <html lang="bg">
 <head>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>@ViewData["Title"] - Училищна библиотека</title>
-
     <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
         body {
-            font-family: Segoe UI, sans-serif;
-            max-width: 900px;
-            margin: 40px auto;
+            background-color: #f6f4ef;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            color: #2c2a29;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        /* Навигация в тъмнозелено и златисто */
+        header {
+            background: linear-gradient(135deg, #1b4332, #2d6a4f);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+            margin-bottom: 2rem;
+            border-bottom: 3px solid #d4a373;
+        }
+        .nav-container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .brand {
+            color: #fefae0;
+            text-decoration: none;
+            font-size: 1.4rem;
+            font-weight: 700;
+        }
+        .nav-links { display: flex; gap: 12px; }
+        .nav-links a {
+            color: #fefae0;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 8px 16px;
+            border-radius: 6px;
+            border: 1px solid rgba(254, 250, 224, 0.25);
+            background: rgba(255, 255, 255, 0.08);
+            transition: all 0.2s;
+        }
+        .nav-links a:hover {
+            background: #d4a373;
+            color: #1b4332;
+            border-color: #d4a373;
         }
 
+        /* Основен контейнер */
+        .container {
+            max-width: 1140px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 0 20px;
+            flex: 1;
+        }
+        .page-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.25rem;
+        }
+        h1, h2 { font-size: 1.75rem; color: #1b4332; }
+
+        /* Бутони */
+        .btn {
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            border: 1px solid transparent;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .btn-add { background-color: #2d6a4f; color: white; }
+        .btn-add:hover { background-color: #1b4332; }
+        .btn-sm { padding: 5px 10px; font-size: 0.82rem; margin-left: 3px; }
+        .btn-details { background-color: #f3f4f6; color: #374151; border-color: #d1d5db; }
+        .btn-details:hover { background-color: #e5e7eb; }
+        .btn-edit { background-color: #fef3c7; color: #92400e; border-color: #fcd34d; }
+        .btn-edit:hover { background-color: #fde68a; }
+        .btn-delete { background-color: #fee2e2; color: #991b1b; border-color: #fca5a5; }
+        .btn-delete:hover { background-color: #fecaca; }
+
+        /* Таблица с ясни очертания между клетките */
+        .card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+            overflow: hidden;
+            margin-bottom: 2rem;
+            border: 1px solid #cbd5e1;
+        }
         table {
             width: 100%;
             border-collapse: collapse;
-        }
-
-        th, td {
-            padding: 10px;
-            border-bottom: 1px solid #ddd;
             text-align: left;
         }
+        thead {
+            background-color: #e9edc9;
+        }
+        th {
+            padding: 13px 15px;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            color: #1b4332;
+            font-weight: 700;
+            border: 1px solid #cbd5e1;
+        }
+        td {
+            padding: 12px 15px;
+            border: 1px solid #cbd5e1;
+            vertical-align: middle;
+        }
+        tbody tr:nth-child(even) { background-color: #fafaf8; }
+        tbody tr:hover { background-color: #f1f5f0; }
+        .text-center { text-align: center; }
+        .text-right { text-align: right; white-space: nowrap; }
+        .fw-bold { font-weight: 600; color: #1b4332; }
 
-        .msg {
-            padding: 10px;
+        /* Баджове */
+        .badge {
+            padding: 4px 10px;
             border-radius: 6px;
-            margin: 15px 0;
+            font-size: 0.82rem;
+            font-weight: 600;
+            display: inline-block;
+        }
+        .badge-genre { background-color: #fefae0; color: #7f5539; border: 1px solid #d4a373; }
+        .badge-ok { background-color: #d8f3dc; color: #1b4332; border: 1px solid #95d5b2; }
+        .badge-empty { background-color: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
+
+        /* Форми */
+        .form-group { margin-bottom: 1rem; }
+        label { display: block; font-weight: 600; margin-bottom: 0.4rem; color: #1b4332; }
+        input[type="text"], input[type="number"], select, textarea {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            font-size: 1rem;
         }
 
-        .success {
-            color: #155724;
-            background: #d4edda;
-            border: 1px solid #c3e6cb;
-        }
-
-        .error {
-            color: #721c24;
-            background: #f8d7da;
-            border: 1px solid #f5c6cb;
-        }
-
-        .free {
-            color: green;
-        }
-
-        .taken {
-            color: #c00;
-        }
-
-        button {
-            padding: 6px 14px;
-            cursor: pointer;
+        footer {
+            background: #e9edc9;
+            text-align: center;
+            padding: 1rem;
+            color: #3a5a40;
+            font-size: 0.85rem;
+            border-top: 1px solid #cbd5e1;
+            margin-top: auto;
         }
     </style>
 </head>
-
 <body>
+    <header>
+        <div class="nav-container">
+            <a class="brand" href="/Books">📚 Училищна библиотека</a>
+            <nav class="nav-links">
+                <a href="/Books">Книги</a>
+                <a href="/Genres">Жанрове</a>
+            </nav>
+        </div>
+    </header>
 
-<h1>Училищна библиотека</h1>
-
-<nav>
-    <a asp-controller="Books" asp-action="Index">Книги</a>
-    <a asp-controller="Genres" asp-action="Index">Жанрове</a>
-</nav>
-
-@if (TempData["Message"] != null)
-{
-    <div class="msg @TempData["MessageType"]">
-        @TempData["Message"]
+    <div class="container">
+        <main role="main">
+            @RenderBody()
+        </main>
     </div>
-}
 
-@RenderBody()
+    <footer>
+        &copy; 2026 - Училищна библиотека
+    </footer>
 
+    @await RenderSectionAsync("Scripts", required: false)
 </body>
 </html>
