@@ -1,21 +1,21 @@
-@* ЗАПАЗИ ТВОЯ @model РЕД ТУК НАЙ-ОТГОРЕ *@
+@model IEnumerable<SchoolLibrary.Data.Models.Genre>
+
+@{
+    ViewData["Title"] = "Жанрове";
+}
 
 <div class="page-header">
-    <h2>Книги</h2>
-    <a asp-action="Create" class="btn btn-add">+ Добави книга</a>
+    <h2>Жанрове</h2>
+    <a asp-action="Create" class="btn btn-add">+ Добави жанр</a>
 </div>
 
 <div class="card">
     <table>
         <thead>
         <tr>
-            <th>№</th>
-            <th>Заглавие</th>
-            <th>Автор</th>
-            <th>Жанр</th>
-            <th class="text-center">Общо копия</th>
-            <th class="text-center">Налични копия</th>
-            <th class="text-right">Действия</th>
+            <th style="width: 80px;">№</th>
+            <th>Име на жанра</th>
+            <th class="text-right" style="width: 240px;">Действия</th>
         </tr>
         </thead>
         <tbody>
@@ -23,24 +23,16 @@
         {
             <tr>
                 <td>@item.Id</td>
-                <td class="fw-bold">@item.Title</td>
-                <td>@item.Author</td>
-                <td><span class="badge badge-genre">@item.GenreName</span></td>
-                <td class="text-center">@item.TotalCopies</td>
-                <td class="text-center">
-                    @if (item.AvailableCopies > 0)
-                    {
-                        <span class="badge badge-ok">@item.AvailableCopies</span>
-                    }
-                    else
-                    {
-                        <span class="badge badge-empty">0</span>
-                    }
-                </td>
+                <td class="fw-bold">@item.Name</td>
                 <td class="text-right">
-                    <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-details">Детайли</a>
                     <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-edit">Редактирай</a>
-                    <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-delete">Изтрий</a>
+                        
+                    <form asp-action="Delete" asp-route-id="@item.Id" method="post" style="display: inline;">
+                        @Html.AntiForgeryToken()
+                        <button type="submit" class="btn btn-sm btn-delete" onclick="return confirm('Сигурни ли сте, че искате да изтриете този жанр?');">
+                            Изтрий
+                        </button>
+                    </form>
                 </td>
             </tr>
         }

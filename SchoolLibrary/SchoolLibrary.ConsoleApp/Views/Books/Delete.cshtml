@@ -4,25 +4,36 @@
     ViewData["Title"] = "Изтриване на книга";
 }
 
-<h1>Изтриване на книга</h1>
-
-<h4>Сигурни ли сте, че искате да изтриете тази книга?</h4>
-
-<div class="mb-3">
-    <p><strong>Заглавие:</strong> @Model.Title</p>
-    <p><strong>Автор:</strong> @Model.Author</p>
-    <p><strong>Година:</strong> @Model.Year</p>
+<div class="page-header" style="max-width: 600px; margin: 0 auto 1.25rem auto;">
+    <h2>Изтриване на книга</h2>
+    <a asp-action="Index" class="btn btn-details">&larr; Назад към списъка</a>
 </div>
 
-<form asp-action="Delete" method="post">
-    <input type="hidden" name="id" value="@Model.Id" />
+<div class="card" style="max-width: 600px; margin: 0 auto; padding: 24px; border-top: 4px solid #b91c1c;">
+    <div style="background-color: #fef2f2; border: 1px solid #fecaca; color: #991b1b; padding: 14px 16px; border-radius: 8px; margin-bottom: 20px;">
+        <strong>Внимание!</strong> Сигурни ли сте, че искате да изтриете тази книга? Това действие не може да бъде отменено.
+    </div>
 
-    <button type="submit" class="btn btn-danger">
-        Изтрий
-    </button>
+    <div style="display: grid; grid-template-columns: 120px 1fr; row-gap: 12px; align-items: center; margin-bottom: 24px; padding: 0 4px;">
+        <span style="color: #6b7280; font-weight: 600;">Заглавие:</span>
+        <span style="font-weight: 700; color: #1b4332; font-size: 1.1rem;">@Model.Title</span>
 
-    <a asp-action="Details" asp-route-id="@Model.Id"
-       class="btn btn-secondary">
-        Отказ
-    </a>
-</form>
+        <span style="color: #6b7280; font-weight: 600;">Автор:</span>
+        <span style="font-weight: 500;">@Model.Author</span>
+
+        <span style="color: #6b7280; font-weight: 600;">Година:</span>
+        <span style="font-weight: 500;">@Model.Year</span>
+    </div>
+
+    <form asp-action="Delete" method="post" style="border-top: 1px solid #e5e7eb; padding-top: 16px; display: flex; gap: 10px;">
+        <input type="hidden" name="id" value="@Model.Id" />
+
+        <button type="submit" class="btn btn-delete" style="background-color: #dc2626; color: white; border-color: #dc2626;">
+            Да, изтрий книгата
+        </button>
+
+        <a asp-action="Details" asp-route-id="@Model.Id" class="btn btn-details">
+            Отказ
+        </a>
+    </form>
+</div>
