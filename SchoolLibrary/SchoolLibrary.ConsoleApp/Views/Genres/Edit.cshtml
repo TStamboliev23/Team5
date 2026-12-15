@@ -1,23 +1,29 @@
-@model Genre
+@model SchoolLibrary.Data.Models.Genre
+
 @{
     ViewData["Title"] = "Преименуване на жанр";
 }
 
-<h2>Преименуване на жанр</h2>
+<div class="page-header" style="max-width: 550px; margin: 0 auto 1.25rem auto;">
+    <h2>Преименуване на жанр</h2>
+    <a asp-action="Index" class="btn btn-details">&larr; Назад към жанровете</a>
+</div>
 
-@if (TempData["Message"] is string message)
-{
-    <p class="msg">@message</p>
-}
+<div class="card" style="max-width: 550px; margin: 0 auto; padding: 24px;">
+    <form asp-action="Edit" method="post">
+        @Html.AntiForgeryToken()
+        <input type="hidden" name="id" value="@Model.Id" />
 
-<form asp-action="Edit" method="post">
-    <input type="hidden" name="id" value="@Model.Id" />
-    <p>
-        <label for="name">Ново име на жанра:</label><br />
-        <input type="text" id="name" name="name" value="@Model.Name" maxlength="50" required />
-    </p>
-    <p>
-        <button type="submit">Преименувай</button>
-        <a asp-action="Index">Отказ</a>
-    </p>
-</form>
+        <div class="form-group">
+            <label for="name">Ново име на жанра:</label>
+            <input type="text" id="name" name="name" value="@Model.Name" required />
+        </div>
+
+        <div style="border-top: 1px solid #e5e7eb; padding-top: 16px; margin-top: 20px; display: flex; gap: 10px;">
+            <button type="submit" class="btn btn-edit" style="background-color: #d97706; color: white; border-color: #d97706;">
+                Преименувай
+            </button>
+            <a asp-action="Index" class="btn btn-details">Отказ</a>
+        </div>
+    </form>
+</div>

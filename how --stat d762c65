@@ -1,0 +1,54 @@
+[33mcommit d42aa725cac90904d8d4f6912636a830fed1561b[m
+Author: TStamboliev23 <TPStamboliev23@codingburgas.bg>
+Date:   Mon Dec 14 21:10:32 2026 +0200
+
+    Fix the issue of Genres button not working and improve the design
+
+ .../.idea/.idea.SchoolLibrary/.idea/workspace.xml  |  89 [32m++++++[m[31m---------------[m
+ .../Views/Books/Delete.cshtml                      |  45 [32m+++++++[m[31m----[m
+ .../Views/Genres/Create.cshtml                     |  33 [32m++++[m[31m----[m
+ .../Views/Genres/Edit.cshtml                       |  40 [32m+++++[m[31m----[m
+ .../Views/Genres/Index.cshtml                      |  44 [32m+++++[m[31m-----[m
+ .../bin/Debug/net9.0/SchoolLibrary.ConsoleApp.dll  | Bin [31m115712[m -> [32m124416[m bytes
+ .../bin/Debug/net9.0/SchoolLibrary.ConsoleApp.pdb  | Bin [31m59800[m -> [32m60892[m bytes
+ .../bin/Debug/net9.0/SchoolLibrary.Data.dll        | Bin [31m52224[m -> [32m52224[m bytes
+ .../bin/Debug/net9.0/SchoolLibrary.Data.pdb        | Bin [31m20752[m -> [32m20752[m bytes
+ .../bin/Debug/net9.0/SchoolLibrary.Services.dll    | Bin [31m9728[m -> [32m9728[m bytes
+ .../bin/Debug/net9.0/SchoolLibrary.Services.pdb    | Bin [31m15648[m -> [32m15648[m bytes
+ .../SchoolLibrary.ConsoleApp.AssemblyInfo.cs       |   2 [32m+[m[31m-[m
+ ...hoolLibrary.ConsoleApp.AssemblyInfoInputs.cache |   2 [32m+[m[31m-[m
+ ...brary.ConsoleApp.csproj.AssemblyReference.cache | Bin [31m15697[m -> [32m15697[m bytes
+ .../obj/Debug/net9.0/SchoolLibrary.ConsoleApp.dll  | Bin [31m115712[m -> [32m124416[m bytes
+ .../obj/Debug/net9.0/SchoolLibrary.ConsoleApp.pdb  | Bin [31m59800[m -> [32m60892[m bytes
+ .../SchoolLibrary.ConsoleApp.sourcelink.json       |   2 [32m+[m[31m-[m
+ .../Debug/net9.0/ref/SchoolLibrary.ConsoleApp.dll  | Bin [31m26112[m -> [32m25088[m bytes
+ .../net9.0/refint/SchoolLibrary.ConsoleApp.dll     | Bin [31m26112[m -> [32m25088[m bytes
+ .../obj/rider.project.model.nuget.info             |   2 [32m+[m[31m-[m
+ .../bin/Debug/net9.0/SchoolLibrary.Data.dll        | Bin [31m52224[m -> [32m52224[m bytes
+ .../bin/Debug/net9.0/SchoolLibrary.Data.pdb        | Bin [31m20752[m -> [32m20752[m bytes
+ .../net9.0/SchoolLibrary.Data.AssemblyInfo.cs      |   2 [32m+[m[31m-[m
+ .../SchoolLibrary.Data.AssemblyInfoInputs.cache    |   2 [32m+[m[31m-[m
+ .../obj/Debug/net9.0/SchoolLibrary.Data.dll        | Bin [31m52224[m -> [32m52224[m bytes
+ .../obj/Debug/net9.0/SchoolLibrary.Data.pdb        | Bin [31m20752[m -> [32m20752[m bytes
+ .../net9.0/SchoolLibrary.Data.sourcelink.json      |   2 [32m+[m[31m-[m
+ .../obj/Debug/net9.0/ref/SchoolLibrary.Data.dll    | Bin [31m12288[m -> [32m12288[m bytes
+ .../obj/Debug/net9.0/refint/SchoolLibrary.Data.dll | Bin [31m12288[m -> [32m12288[m bytes
+ .../obj/rider.project.model.nuget.info             |   2 [32m+[m[31m-[m
+ .../bin/Debug/net9.0/SchoolLibrary.Data.dll        | Bin [31m52224[m -> [32m52224[m bytes
+ .../bin/Debug/net9.0/SchoolLibrary.Data.pdb        | Bin [31m20752[m -> [32m20752[m bytes
+ .../bin/Debug/net9.0/SchoolLibrary.Services.dll    | Bin [31m9728[m -> [32m9728[m bytes
+ .../bin/Debug/net9.0/SchoolLibrary.Services.pdb    | Bin [31m15648[m -> [32m15648[m bytes
+ .../net9.0/SchoolLibrary.Services.AssemblyInfo.cs  |   2 [32m+[m[31m-[m
+ ...SchoolLibrary.Services.AssemblyInfoInputs.cache |   2 [32m+[m[31m-[m
+ ...Library.Services.csproj.AssemblyReference.cache | Bin [31m19890[m -> [32m19890[m bytes
+ .../obj/Debug/net9.0/SchoolLibrary.Services.dll    | Bin [31m9728[m -> [32m9728[m bytes
+ .../obj/Debug/net9.0/SchoolLibrary.Services.pdb    | Bin [31m15648[m -> [32m15648[m bytes
+ .../net9.0/SchoolLibrary.Services.sourcelink.json  |   2 [32m+[m[31m-[m
+ .../Debug/net9.0/ref/SchoolLibrary.Services.dll    | Bin [31m6144[m -> [32m6144[m bytes
+ .../Debug/net9.0/refint/SchoolLibrary.Services.dll | Bin [31m6144[m -> [32m6144[m bytes
+ .../obj/rider.project.model.nuget.info             |   2 [32m+[m[31m-[m
+ .../net9.0/SchoolLibrary.Tests.AssemblyInfo.cs     |   2 [32m+[m[31m-[m
+ .../SchoolLibrary.Tests.AssemblyInfoInputs.cache   |   2 [32m+[m[31m-[m
+ ...oolLibrary.Tests.csproj.AssemblyReference.cache | Bin [31m27578[m -> [32m28729[m bytes
+ .../obj/rider.project.model.nuget.info             |   2 [32m+[m[31m-[m
+ 47 files changed, 128 insertions(+), 153 deletions(-)
