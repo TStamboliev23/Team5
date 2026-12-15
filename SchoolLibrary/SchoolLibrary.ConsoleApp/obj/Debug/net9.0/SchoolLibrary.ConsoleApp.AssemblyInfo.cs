@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SchoolLibrary.ConsoleApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cd5fa56e4ada8c11121c3d400b402aba900d1884")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e0477d8e4233dac7c6b17428eefa2cae3fcb9be0")]
 [assembly: System.Reflection.AssemblyProductAttribute("SchoolLibrary.ConsoleApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SchoolLibrary.ConsoleApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

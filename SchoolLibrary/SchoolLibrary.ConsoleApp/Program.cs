@@ -21,6 +21,7 @@ builder.Services.AddScoped<IBookRepository, EfBookRepository>();
 builder.Services.AddScoped<BookService>();
 builder.Services.AddScoped<IGenreRepository, EfGenreRepository>();
 builder.Services.AddScoped<GenreService>();
+builder.Services.AddScoped<ReaderService>();
 
 var app = builder.Build();
 
